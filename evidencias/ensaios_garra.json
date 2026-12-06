@@ -1,0 +1,74 @@
+{
+  "casos": [
+    {
+      "caso": "Homing em duas velocidades",
+      "esperado": "ABERTA",
+      "observado": "ABERTA"
+    },
+    {
+      "caso": "Comando fora de curso",
+      "esperado": "CURSO_INVALIDO",
+      "observado": "CURSO_INVALIDO"
+    },
+    {
+      "caso": "Pega sem entrada de força instalada",
+      "esperado": "SEM_SENSOR_SEM_MOVIMENTO",
+      "observado": "SEM_SENSOR_SEM_MOVIMENTO"
+    },
+    {
+      "caso": "Fechamento a vazio",
+      "esperado": "SEM_CONFIRMACAO",
+      "observado": "SEM_CONFIRMACAO"
+    },
+    {
+      "caso": "Pulsos para 30 mm",
+      "esperado": 48000,
+      "observado": 48000
+    },
+    {
+      "caso": "Duração virtual dos pulsos, em s",
+      "esperado": 3.8,
+      "observado": 3.8
+    },
+    {
+      "caso": "Abertura e verificação do fim de curso",
+      "esperado": "ABERTA",
+      "observado": "ABERTA"
+    },
+    {
+      "caso": "Contato simulado com peça de 80 mm",
+      "esperado": "PEGA_CONFIRMADA",
+      "observado": "PEGA_CONFIRMADA"
+    },
+    {
+      "caso": "Perda do sinal durante retenção",
+      "esperado": "PEGA_PERDIDA",
+      "observado": "PEGA_PERDIDA"
+    },
+    {
+      "caso": "Fim de curso preso em LOW",
+      "esperado": "FIM_DE_CURSO_SEM_TRANSICAO",
+      "observado": "FIM_DE_CURSO_SEM_TRANSICAO"
+    },
+    {
+      "caso": "Fim de curso aberto permanentemente",
+      "esperado": "FIM_DE_CURSO_SEM_TRANSICAO",
+      "observado": "FIM_DE_CURSO_SEM_TRANSICAO"
+    },
+    {
+      "caso": "Atraso no gerador de pulsos",
+      "esperado": "TIMEOUT",
+      "observado": "TIMEOUT"
+    },
+    {
+      "caso": "Entrada de parada",
+      "esperado": "PARADA",
+      "observado": "PARADA"
+    }
+  ],
+  "curso_contato_mm": 5.0019,
+  "tempos_pulsos_s": [
+    3.8,
+    2.833333
+  ]
+}

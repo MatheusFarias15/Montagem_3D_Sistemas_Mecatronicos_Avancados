@@ -1,0 +1,389 @@
+[
+  {
+    "modelo": "20:1 micro cicloidal",
+    "step": "20-1 Micro Cycloidal.step",
+    "step_bytes": 48436851,
+    "esquema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 3 1 1 }",
+    "stl": [
+      {
+        "arquivo": "Base - Nema 17.stl",
+        "dim_mm": [
+          42.0,
+          42.0,
+          9.0
+        ],
+        "triangulos": 5108
+      },
+      {
+        "arquivo": "Base - Plain.stl",
+        "dim_mm": [
+          41.998,
+          41.998,
+          6.5
+        ],
+        "triangulos": 5154
+      },
+      {
+        "arquivo": "Discs Neg 0.025mm.stl",
+        "dim_mm": [
+          35.078,
+          35.043,
+          4.6
+        ],
+        "triangulos": 24286
+      },
+      {
+        "arquivo": "Discs Neg 0.05mm.stl",
+        "dim_mm": [
+          35.028,
+          34.993,
+          4.6
+        ],
+        "triangulos": 24140
+      },
+      {
+        "arquivo": "Discs Neg 0.075mm.stl",
+        "dim_mm": [
+          34.979,
+          34.943,
+          4.6
+        ],
+        "triangulos": 24692
+      },
+      {
+        "arquivo": "Discs Neg 0.1mm.stl",
+        "dim_mm": [
+          34.928,
+          34.894,
+          4.6
+        ],
+        "triangulos": 26362
+      },
+      {
+        "arquivo": "Discs Nul 0.00mm.stl",
+        "dim_mm": [
+          35.128,
+          35.093,
+          4.6
+        ],
+        "triangulos": 24120
+      },
+      {
+        "arquivo": "Discs Pos 0.025mm.stl",
+        "dim_mm": [
+          35.179,
+          35.143,
+          4.6
+        ],
+        "triangulos": 24668
+      },
+      {
+        "arquivo": "Discs Pos 0.05mm.stl",
+        "dim_mm": [
+          35.228,
+          35.193,
+          4.6
+        ],
+        "triangulos": 21030
+      },
+      {
+        "arquivo": "Discs Pos 0.075mm.stl",
+        "dim_mm": [
+          35.278,
+          35.243,
+          4.6
+        ],
+        "triangulos": 22428
+      },
+      {
+        "arquivo": "Discs Pos 0.1mm.stl",
+        "dim_mm": [
+          35.328,
+          35.293,
+          4.6
+        ],
+        "triangulos": 16002
+      },
+      {
+        "arquivo": "End Cap.stl",
+        "dim_mm": [
+          41.995,
+          41.991,
+          6.5
+        ],
+        "triangulos": 9174
+      },
+      {
+        "arquivo": "Housing.stl",
+        "dim_mm": [
+          41.993,
+          41.995,
+          18.2
+        ],
+        "triangulos": 7280
+      },
+      {
+        "arquivo": "Shaft.stl",
+        "dim_mm": [
+          8.047,
+          9.3,
+          23.2
+        ],
+        "triangulos": 1750
+      }
+    ],
+    "bom": "20-1 Micro Cycloidal BOM.csv",
+    "unidades": 28,
+    "custo_pecas": "$13.88",
+    "custo_pacotes": "$55.11"
+  },
+  {
+    "modelo": "26:1 micro harmônico",
+    "step": "26-1 Micro Harmonic.step",
+    "step_bytes": 11189170,
+    "esquema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 3 1 1 }",
+    "stl": [
+      {
+        "arquivo": "Base - Nema 17.stl",
+        "dim_mm": [
+          42.0,
+          42.0,
+          10.375
+        ],
+        "triangulos": 12082
+      },
+      {
+        "arquivo": "Flex Spline 0.00mm.stl",
+        "dim_mm": [
+          31.9,
+          31.866,
+          7.5
+        ],
+        "triangulos": 8292
+      },
+      {
+        "arquivo": "Flex Spline 0.05mm.stl",
+        "dim_mm": [
+          31.996,
+          31.966,
+          7.5
+        ],
+        "triangulos": 7684
+      },
+      {
+        "arquivo": "Flex Spline 0.10mm.stl",
+        "dim_mm": [
+          32.096,
+          32.065,
+          7.5
+        ],
+        "triangulos": 7660
+      },
+      {
+        "arquivo": "Flex Spline 0.15mm.stl",
+        "dim_mm": [
+          32.196,
+          32.165,
+          7.5
+        ],
+        "triangulos": 7656
+      },
+      {
+        "arquivo": "Flex Spline 0.20mm.stl",
+        "dim_mm": [
+          32.296,
+          32.265,
+          7.5
+        ],
+        "triangulos": 7482
+      },
+      {
+        "arquivo": "Flex Spline 0.25mm.stl",
+        "dim_mm": [
+          32.396,
+          32.365,
+          7.5
+        ],
+        "triangulos": 7462
+      },
+      {
+        "arquivo": "Housing.stl",
+        "dim_mm": [
+          42.0,
+          42.0,
+          22.7
+        ],
+        "triangulos": 5868
+      },
+      {
+        "arquivo": "Output.stl",
+        "dim_mm": [
+          36.591,
+          36.596,
+          14.575
+        ],
+        "triangulos": 11916
+      },
+      {
+        "arquivo": "Shaft.stl",
+        "dim_mm": [
+          19.8,
+          23.0,
+          18.7
+        ],
+        "triangulos": 16274
+      }
+    ],
+    "bom": "26-1 Micro Harmonic BOM.csv",
+    "unidades": 28,
+    "custo_pecas": "$10.72",
+    "custo_pacotes": "$41.09"
+  },
+  {
+    "modelo": "26:1 cicloidal de alto torque",
+    "step": "26-1 High-Torque Cycloidal.step",
+    "step_bytes": 14557179,
+    "esquema": "AUTOMOTIVE_DESIGN { 1 0 10303 214 3 1 1 }",
+    "stl": [
+      {
+        "arquivo": "Base - Nema 17.stl",
+        "dim_mm": [
+          61.988,
+          61.993,
+          5.0
+        ],
+        "triangulos": 4708
+      },
+      {
+        "arquivo": "Base - Plain.stl",
+        "dim_mm": [
+          61.988,
+          61.993,
+          12.0
+        ],
+        "triangulos": 5978
+      },
+      {
+        "arquivo": "Bearing Brace.stl",
+        "dim_mm": [
+          40.091,
+          40.096,
+          7.0
+        ],
+        "triangulos": 3170
+      },
+      {
+        "arquivo": "Discs Neg 0.025mm.stl",
+        "dim_mm": [
+          47.029,
+          47.108,
+          5.4
+        ],
+        "triangulos": 18018
+      },
+      {
+        "arquivo": "Discs Neg 0.05mm.stl",
+        "dim_mm": [
+          46.979,
+          47.058,
+          5.4
+        ],
+        "triangulos": 18038
+      },
+      {
+        "arquivo": "Discs Neg 0.075mm.stl",
+        "dim_mm": [
+          46.929,
+          47.009,
+          5.4
+        ],
+        "triangulos": 18062
+      },
+      {
+        "arquivo": "Discs Neg 0.1mm.stl",
+        "dim_mm": [
+          46.879,
+          46.958,
+          5.4
+        ],
+        "triangulos": 16622
+      },
+      {
+        "arquivo": "Discs Nul 0.00mm.stl",
+        "dim_mm": [
+          47.079,
+          47.158,
+          5.4
+        ],
+        "triangulos": 18724
+      },
+      {
+        "arquivo": "Discs Pos 0.025mm.stl",
+        "dim_mm": [
+          47.129,
+          47.208,
+          5.4
+        ],
+        "triangulos": 17954
+      },
+      {
+        "arquivo": "Discs Pos 0.05mm.stl",
+        "dim_mm": [
+          47.179,
+          47.258,
+          5.4
+        ],
+        "triangulos": 19410
+      },
+      {
+        "arquivo": "Discs Pos 0.075mm.stl",
+        "dim_mm": [
+          47.229,
+          47.308,
+          5.4
+        ],
+        "triangulos": 19382
+      },
+      {
+        "arquivo": "Discs Pos 0.1mm.stl",
+        "dim_mm": [
+          47.279,
+          47.358,
+          5.4
+        ],
+        "triangulos": 19354
+      },
+      {
+        "arquivo": "End Cap.stl",
+        "dim_mm": [
+          61.986,
+          61.993,
+          12.0
+        ],
+        "triangulos": 6098
+      },
+      {
+        "arquivo": "Housing.stl",
+        "dim_mm": [
+          61.986,
+          61.993,
+          25.0
+        ],
+        "triangulos": 7376
+      },
+      {
+        "arquivo": "Shaft.stl",
+        "dim_mm": [
+          13.398,
+          12.15,
+          23.0
+        ],
+        "triangulos": 2226
+      }
+    ],
+    "bom": "26-1 High-Torque Cycloidal BOM.csv",
+    "unidades": 28,
+    "custo_pecas": "$14.94",
+    "custo_pacotes": "$47.48"
+  }
+]

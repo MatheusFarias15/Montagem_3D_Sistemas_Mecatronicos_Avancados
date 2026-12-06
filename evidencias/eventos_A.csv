@@ -1,0 +1,141 @@
+﻿t_s;estado;evento
+0.0;Home;Posição inicial
+0.0;MoveJ P1A;Trajetória com destino P1A
+1.7343;Espera DI0;DI0=0. Ventosa desligada e sem coleta.
+3.7343;Espera DI0;DI0=0. Aguardando chegada.
+4.2343;Peça em P1;DI0=1. Presença na esteira.
+4.2343;MoveL P1;Trajetória com destino P1
+5.047;Vácuo ON;DO0=1. Aguardar 0,30 s.
+5.347;MoveL P1A;Trajetória com destino P1A
+6.1597;MoveJ P2eA;Trajetória com destino P2eA
+7.5866;MoveL P2e;Trajetória com destino P2e
+8.3993;MoveP P2;Trajetória com destino P2
+9.6664;Inspeção;Janela de estabilização de 0,35 s.
+10.0164;Resultado;DI1=1. OK → P3.1.
+10.0164;MoveL P2A;Trajetória com destino P2A
+10.8292;MoveJ P3.1A;Trajetória com destino P3.1A
+12.8484;MoveL P3.1;Trajetória com destino P3.1
+13.6611;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+13.9611;Depósito;OK. 1/6 no palete e 0 no refugo.
+13.9611;MoveL P3.1A;Trajetória com destino P3.1A
+14.7738;MoveJ P1A;Trajetória com destino P1A
+17.6204;Espera DI0;DI0=0. Aguardando chegada.
+18.1204;Peça em P1;DI0=1. Presença na esteira.
+18.1204;MoveL P1;Trajetória com destino P1
+18.9331;Vácuo ON;DO0=1. Aguardar 0,30 s.
+19.2331;MoveL P1A;Trajetória com destino P1A
+20.0458;MoveJ P2eA;Trajetória com destino P2eA
+21.4727;MoveL P2e;Trajetória com destino P2e
+22.2854;MoveP P2;Trajetória com destino P2
+23.5525;Inspeção;Janela de estabilização de 0,35 s.
+23.9025;Resultado;DI1=0. NOK → P4.
+23.9025;MoveL P2A;Trajetória com destino P2A
+24.7153;MoveJ P4A;Trajetória com destino P4A
+27.4194;MoveL P4;Trajetória com destino P4
+28.2321;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+28.5321;Depósito;NOK. 1/6 no palete e 1 no refugo.
+28.5321;MoveL P4A;Trajetória com destino P4A
+29.3448;MoveJ P1A;Trajetória com destino P1A
+32.8764;Espera DI0;DI0=0. Aguardando chegada.
+33.3764;Peça em P1;DI0=1. Presença na esteira.
+33.3764;MoveL P1;Trajetória com destino P1
+34.1891;Vácuo ON;DO0=1. Aguardar 0,30 s.
+34.4891;MoveL P1A;Trajetória com destino P1A
+35.3018;MoveJ P2eA;Trajetória com destino P2eA
+36.7287;MoveL P2e;Trajetória com destino P2e
+37.5414;MoveP P2;Trajetória com destino P2
+38.8085;Inspeção;Janela de estabilização de 0,35 s.
+39.1585;Resultado;DI1=1. OK → P3.2.
+39.1585;MoveL P2A;Trajetória com destino P2A
+39.9713;MoveJ P3.2A;Trajetória com destino P3.2A
+41.7392;MoveL P3.2;Trajetória com destino P3.2
+42.5519;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+42.8519;Depósito;OK. 2/6 no palete e 1 no refugo.
+42.8519;MoveL P3.2A;Trajetória com destino P3.2A
+43.6646;MoveJ P1A;Trajetória com destino P1A
+46.26;Espera DI0;DI0=0. Aguardando chegada.
+46.76;Peça em P1;DI0=1. Presença na esteira.
+46.76;MoveL P1;Trajetória com destino P1
+47.5727;Vácuo ON;DO0=1. Aguardar 0,30 s.
+47.8727;MoveL P1A;Trajetória com destino P1A
+48.6853;MoveJ P2eA;Trajetória com destino P2eA
+50.1122;MoveL P2e;Trajetória com destino P2e
+50.9249;MoveP P2;Trajetória com destino P2
+52.192;Inspeção;Janela de estabilização de 0,35 s.
+52.542;Resultado;DI1=1. OK → P3.3.
+52.542;MoveL P2A;Trajetória com destino P2A
+53.3549;MoveJ P3.3A;Trajetória com destino P3.3A
+54.9613;MoveL P3.3;Trajetória com destino P3.3
+55.774;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+56.074;Depósito;OK. 3/6 no palete e 1 no refugo.
+56.074;MoveL P3.3A;Trajetória com destino P3.3A
+56.8867;MoveJ P1A;Trajetória com destino P1A
+59.3208;Espera DI0;DI0=0. Aguardando chegada.
+59.8208;Peça em P1;DI0=1. Presença na esteira.
+59.8208;MoveL P1;Trajetória com destino P1
+60.6335;Vácuo ON;DO0=1. Aguardar 0,30 s.
+60.9335;MoveL P1A;Trajetória com destino P1A
+61.7462;MoveJ P2eA;Trajetória com destino P2eA
+63.1731;MoveL P2e;Trajetória com destino P2e
+63.9858;MoveP P2;Trajetória com destino P2
+65.2528;Inspeção;Janela de estabilização de 0,35 s.
+65.6028;Resultado;DI1=0. NOK → P4.
+65.6028;MoveL P2A;Trajetória com destino P2A
+66.4157;MoveJ P4A;Trajetória com destino P4A
+69.1198;MoveL P4;Trajetória com destino P4
+69.9325;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+70.2325;Depósito;NOK. 3/6 no palete e 2 no refugo.
+70.2325;MoveL P4A;Trajetória com destino P4A
+71.0452;MoveJ P1A;Trajetória com destino P1A
+74.5768;Espera DI0;DI0=0. Aguardando chegada.
+75.0768;Peça em P1;DI0=1. Presença na esteira.
+75.0768;MoveL P1;Trajetória com destino P1
+75.8895;Vácuo ON;DO0=1. Aguardar 0,30 s.
+76.1895;MoveL P1A;Trajetória com destino P1A
+77.0022;MoveJ P2eA;Trajetória com destino P2eA
+78.4291;MoveL P2e;Trajetória com destino P2e
+79.2418;MoveP P2;Trajetória com destino P2
+80.5089;Inspeção;Janela de estabilização de 0,35 s.
+80.8589;Resultado;DI1=1. OK → P3.4.
+80.8589;MoveL P2A;Trajetória com destino P2A
+81.6717;MoveJ P3.4A;Trajetória com destino P3.4A
+83.8627;MoveL P3.4;Trajetória com destino P3.4
+84.6754;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+84.9754;Depósito;OK. 4/6 no palete e 2 no refugo.
+84.9754;MoveL P3.4A;Trajetória com destino P3.4A
+85.7881;MoveJ P1A;Trajetória com destino P1A
+88.8066;Espera DI0;DI0=0. Aguardando chegada.
+89.3066;Peça em P1;DI0=1. Presença na esteira.
+89.3066;MoveL P1;Trajetória com destino P1
+90.1193;Vácuo ON;DO0=1. Aguardar 0,30 s.
+90.4193;MoveL P1A;Trajetória com destino P1A
+91.232;MoveJ P2eA;Trajetória com destino P2eA
+92.6589;MoveL P2e;Trajetória com destino P2e
+93.4716;MoveP P2;Trajetória com destino P2
+94.7387;Inspeção;Janela de estabilização de 0,35 s.
+95.0887;Resultado;DI1=1. OK → P3.5.
+95.0887;MoveL P2A;Trajetória com destino P2A
+95.9015;MoveJ P3.5A;Trajetória com destino P3.5A
+97.8368;MoveL P3.5;Trajetória com destino P3.5
+98.6495;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+98.9495;Depósito;OK. 5/6 no palete e 2 no refugo.
+98.9495;MoveL P3.5A;Trajetória com destino P3.5A
+99.7622;MoveJ P1A;Trajetória com destino P1A
+102.5249;Espera DI0;DI0=0. Aguardando chegada.
+103.0249;Peça em P1;DI0=1. Presença na esteira.
+103.0249;MoveL P1;Trajetória com destino P1
+103.8376;Vácuo ON;DO0=1. Aguardar 0,30 s.
+104.1376;MoveL P1A;Trajetória com destino P1A
+104.9503;MoveJ P2eA;Trajetória com destino P2eA
+106.3772;MoveL P2e;Trajetória com destino P2e
+107.1899;MoveP P2;Trajetória com destino P2
+108.457;Inspeção;Janela de estabilização de 0,35 s.
+108.807;Resultado;DI1=1. OK → P3.6.
+108.807;MoveL P2A;Trajetória com destino P2A
+109.6198;MoveJ P3.6A;Trajetória com destino P3.6A
+111.3777;MoveL P3.6;Trajetória com destino P3.6
+112.1903;Vácuo OFF;DO0=0. Aguardar 0,30 s.
+112.4903;Depósito;OK. 6/6 no palete e 2 no refugo.
+112.4903;MoveL P3.6A;Trajetória com destino P3.6A
+113.303;MoveJ P1A;Trajetória com destino P1A
+115.8884;Fim;Palete cheio. Próxima peça bloqueada.

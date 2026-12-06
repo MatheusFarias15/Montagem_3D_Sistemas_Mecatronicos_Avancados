@@ -1,0 +1,17 @@
+﻿Componente;Qtd.;Especificação preliminar;Validação
+Placa e suportes impressos;1 conjunto;Placa 212 × 64 × 5 mm e 2 suportes;Inspecionar empeno e fixação
+Carros com mordentes impressos;2;Espelhados em X com alojamentos de buchas;Medir alinhamento
+Almofadas TPU;2;2 × 29 × 27 mm;Medir atrito e pressão de contato
+Guia de aço;2;Ø8 × 184 mm;Conferir tolerância geométrica
+Bucha linear;4;Ø8 interno e Ø12 externo nominal;Conferir folga de ajuste e curso
+Fuso trapezoidal de roscas opostas;1;T8 com avanço 2 mm/volta em cada metade;Verificar disponibilidade e encosto axial
+Porca de fuso;2;Uma LH e uma RH T8 × 2;Conferir sede e folga axial
+Rolamento de suporte;2;8 × 16 × 5 mm nominal;Definir retenção axial do fuso
+Acoplamento e flange do motor;1 conjunto;NEMA 16 de 39 mm e eixo T8;Conferir diâmetro do eixo e piloto reais
+ESP32;1;ESP32 clássico com GPIO 23/25/26/27/32/33;MicroPython v1.26
+Driver e motor;1 de cada;TMC2209 com Rsense 0,11 Ω e NEMA 16 0,6 A/fase de referência;Confirmar a placa e ficha do motor
+Fonte DC e capacitor;1 de cada;12 V com limitação de corrente e capacitor eletrolítico 100 µF ≥ 25 V;Monitorar VM e temperatura no ensaio
+Fim de curso;1;Contato normalmente aberto para GND;Montar antes do batente mecânico
+Comparador de força;1 opcional;Saída digital 3,3 V compatível, ativa em LOW;Calibrar limiar antes de habilitar
+Botão de parada de comando;1 opcional;Contato normalmente aberto para GND;Verificar entrada GPIO 23
+Ferragens de montagem;1 conjunto;M3, porcas e terminais conforme componentes;Definir comprimentos após protótipo

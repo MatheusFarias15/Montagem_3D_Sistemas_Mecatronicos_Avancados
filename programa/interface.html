@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Montagem 3D | Sistemas Mecatrônicos Avançados</title>
+<style>
+:root{color-scheme:dark;--bg:#101d29;--ink:#eaf4f8;--muted:#a9bdc9;--line:#344756;--green:#8be3c9;--orange:#efad76;font-family:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}
+header,main{width:min(1500px,100%);margin:auto;padding:20px clamp(14px,3vw,44px)}
+header{display:flex;align-items:end;justify-content:space-between;gap:20px;padding-bottom:4px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,38px);font-weight:650;letter-spacing:-.035em}h2{font-size:17px}
+header p,.hint,#log li span{color:var(--muted);font-size:13px}header p{margin-top:4px}
+nav,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+button,select{font:inherit;color:inherit;border:1px solid var(--line);background:#1a2a39;border-radius:5px;padding:7px 11px;cursor:pointer}
+button[aria-pressed="true"],#play{background:var(--green);color:#112b33;border-color:var(--green);font-weight:650}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 278px;gap:22px}
+canvas{display:block;width:100%;aspect-ratio:1.65;border:1px solid var(--line);border-radius:7px;touch-action:none;cursor:grab;background:#142737}
+canvas:active{cursor:grabbing}.actions{margin-top:12px}label{font-size:13px}.wide{flex:1;min-width:120px;display:flex;align-items:center}
+input[type="range"]{accent-color:var(--green);width:100%}output{font-variant-numeric:tabular-nums;min-width:58px;text-align:right}
+aside{border-left:1px solid var(--line);padding-left:18px;min-width:0}
+dl{display:grid;grid-template-columns:1fr auto;font-size:14px;gap:0;margin:10px 0 22px}dt,dd{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}dt{color:var(--muted)}dd{text-align:right;font-weight:650;max-width:124px}.good{color:var(--green)}.warn{color:var(--orange)}
+#log{list-style:none;padding:0;margin:8px 0}#log li{border-bottom:1px solid var(--line);padding:7px 0;font-size:13px;line-height:1.3}#log li span{display:block;margin-top:2px}
+.hint{margin-top:8px;line-height:1.45}[hidden]{display:none!important}
+body.capture header,body.capture aside,body.capture .actions,body.capture .hint{display:none!important}
+body.capture main{width:100%;padding:0}body.capture .layout{display:block}body.capture canvas{border:0;border-radius:0;width:100vw;height:100vh;aspect-ratio:auto;cursor:default}
+@media(max-width:780px){header{align-items:start;flex-direction:column}.layout{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line);padding:14px 0 0}dl{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Montagem 3D</h1><p>Sistemas Mecatrônicos Avançados · EX-12 e SMA-15</p></div>
+  <nav aria-label="Vistas da montagem">
+    <button id="iso" aria-pressed="true">Célula 3D</button>
+    <button id="planta" aria-pressed="false">Planta</button>
+    <button id="garra" aria-pressed="false">Garra SMA-15</button>
+  </nav>
+</header>
+<main>
+  <div class="layout">
+    <section aria-label="Área da montagem">
+      <canvas id="scene" aria-label="Modelo tridimensional da montagem"></canvas>
+      <div class="actions" id="cellActions">
+        <button id="play">Reproduzir</button><button id="reset">Reiniciar</button>
+        <label>Rodada <select id="config" aria-label="Rodada"></select></label>
+        <label>Velocidade <select id="speed" aria-label="Velocidade de reprodução"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+        <label class="wide"><input type="range" id="time" min="0" step="any" value="0" aria-label="Tempo do ciclo"></label><output id="clock">0,0 s</output>
+      </div>
+      <div class="actions" id="gripActions" hidden>
+        <button id="openGrip">Abrir</button><button id="closeGrip">Fechar a vazio</button><button id="holdGrip">Simular pega</button>
+        <label class="wide"><input type="range" id="travel" min="0" max="30" step="0.1" value="0" aria-label="Deslocamento por mordente"></label><output id="millimeters">0,0 mm</output>
+      </div>
+      <p class="hint" id="hint">Arraste para girar a célula ou use a roda do mouse para aproximar. O lote inclui ausência de peça, rotas OK e NOK e bloqueio ao completar o palete.</p>
+    </section>
+    <aside>
+      <h2 id="statusTitle">Sinais da célula</h2>
+      <dl id="status"></dl>
+      <h2 id="logTitle">Eventos</h2>
+      <ol id="log"></ol>
+    </aside>
+  </div>
+</main>
+<script id="dados" type="application/json">__DATA__</script>
+<script>
+__ENGINE__
+__PLAYER__
+</script>
+</body>
+</html>

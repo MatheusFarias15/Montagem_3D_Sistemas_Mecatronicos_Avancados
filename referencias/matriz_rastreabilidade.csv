@@ -1,0 +1,17 @@
+﻿Requisito;Documento e página;Arquivo ou evidência;Verificação;Slide;Natureza
+Montagem em escala e carcaça 120 × 80 × 40 mm;EX-12 p. 1–2;cad/Carcaca_EX12.stl e evidencias/celula_iso.png;Extensões XYZ e vista 3D;1–2;Modelo
+Planta e envelope;EX-12 p. 1;celula_planta.png e layout.json;Escala de 200 mm e raio nominal de 850 mm;2;Referência e modelo
+Comparação UR5e e UR10e;EX-12 p. 2 e fichas UR;simulacao.json;22 poses resolvidas para cada modelo nominal;2;Referência e simulação
+TCP e carga útil;EX-12 p. 1–2;layout.json e programa/Polyscope_X.md;TCP de 85 mm com carga estimada em 0,80 kg;2 e 11;Hipótese e cálculo
+Posições e referências Base/Ferramenta;EX-12 p. 2;poses.csv;22 poses por rodada com XYZ e seis juntas;9 e 11;Simulação
+Transferência, aproximação e varredura;EX-12 p. 1–2 e SMA-12 exemplo;simular.py e Polyscope_X.md;MoveJ, MoveL 50 mm e MoveP em P2;3 e 11;Simulação
+DI0, DI1, DO0 e lote de seis OK;EX-12 p. 1–2;eventos_C.csv e Demonstracao_EX12.webm;Espera sem presença, 6 OK, 2 NOK, bloqueio da próxima peça;3;Simulação
+Três configurações, tempo e comparação com 12 s;EX-12 p. 2;layout.json e ciclos.csv;Oito ciclos em cada rodada, com variação de parâmetros e da Base;4 e 10;Simulação
+Colisões, limites e singularidade;EX-12 p. 2;simulacao.json;C escolhido 1.564 amostras e ramo alternativo com colisão no sensor;4;Simulação
+Ventosa, rígida e Fin Ray;SMA-13 Fin Ray p. 7–15 e 18–22;fin_ray_sofla_fig10.png e relatório;Força média de liberação 8,85→22,50 N no estudo;5;Referência e cálculo
+STEP, STL, notas e BOM dos três redutores;SMA-14 p. 7–10 e Overview p. 1–2;referencias/cad_catalogo.json e BOMs;Cabeçalho STEP, dimensões do Housing.stl e custos do BOM;6 e 14;Referência e cálculo
+Garra com T8 de passo oposto e curso de 30 mm;SMA-15 NEMA 16 p. 1;cad/Garra_SMA15.scad e Garra_SMA15.glb;Abertura 90 a 30 mm, pega de 80 mm após 5 mm por lado;7;Modelo
+Força, velocidade, pulsos, resolução e NEMA 20;SMA-15 NEMA 16 p. 1–2 e NEMA 20 p. 4–10;relatório e testar.py;Perfil de pulsos 3,80 s e 2,83 s;7 e 12;Cálculo e simulação
+Ligações e corrente;SMA-15 NEMA 16 p. 2 e TMC2209 datasheet;ligação no relatório e referencias/BOM_garra.csv;GPIO e ajuste Vref documentados;8 e 13;Projeto
+Homing, abertura, fechamento e falhas;SMA-15 NEMA 16 p. 2–3;controle.py e ensaios_garra.json;13 verificações com o núcleo do firmware e I/O virtual;8;Teste virtual
+Força, curso, repetibilidade e aquecimento em bancada;SMA-15 NEMA 16 p. 3;protocolo no relatório;Medições dependem de protótipo instrumentado;15;Pendente
